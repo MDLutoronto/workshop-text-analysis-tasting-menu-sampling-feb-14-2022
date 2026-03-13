@@ -1,8 +1,13 @@
 ---
 title: "Workshop Recording: Text Analysis Tasting Menu: A Sampling of Available Tools (Feb. 14, 2022)"
 layout: "home"
-description: ""
+description: "This page provides a video recording of a workshop on various text analysis tools."
 permalink: "/"  #! Remove this if not the homepage
+staff:
+ - name: Kara Handren
+   link: https://library.utoronto.ca/staff/kara-handren
+ - name: Nick Field
+   link: https://library.utoronto.ca/staff/nick-field
 ---
 
 # Workshop Recording: Text Analysis Tasting Menu: A Sampling of Available Tools (Feb. 14, 2022)
@@ -21,8 +26,10 @@ This session will include a brief introduction to each tool, outlining the type 
 
 This workshop will also include an introduction to text analysis, and tips on how to select the appropriate tool for your use case. A summary table will be distributed to attendees, along with links to further resources for those wishing to explore a particular tool in more detail.
 
-Please visit our [Text \& Data Mining Tools webpage](https://mdl.library.utoronto.ca/technology/text-and-data-mining-software/text-and-data-mining-tools-overview) for more information regarding access to software.
+Please visit our [Text & Data Mining Tools webpage](https://mdl.library.utoronto.ca/technology/text-and-data-mining-software/text-and-data-mining-tools-overview) for more information regarding access to software.
 
-[**Recording \- 1:09:15**](https://play.library.utoronto.ca/watch/dcee158db446cb9a2dc4168eccf30f77)**,** [**Slides**](https://docs.google.com/presentation/d/10Wh57pI8A4LQUTQeAyCyH27_u44C-FM_vov-9VHn7mA/edit#slide=id.p)**, \&** [**Cheat Sheet comparing various platforms**](https://docs.google.com/spreadsheets/d/1ejQ2mBVaa7ETi5zOoQi6wgFJhrJmtHmwb36RA-LBUi0/edit?gid=0#gid=0).
+[**Recording \- 1:09:15**](https://play.library.utoronto.ca/watch/dcee158db446cb9a2dc4168eccf30f77)**,** [**Slides**](https://docs.google.com/presentation/d/10Wh57pI8A4LQUTQeAyCyH27_u44C-FM_vov-9VHn7mA/edit#slide=id.p)**, &** [**Cheat Sheet comparing various platforms**](https://docs.google.com/spreadsheets/d/1ejQ2mBVaa7ETi5zOoQi6wgFJhrJmtHmwb36RA-LBUi0/edit?gid=0#gid=0).
 
-Technique: [Text and Data Mining](/technique/text-and-data-mining), [Cleaning data](/technique/cleaning-data), [Extracting data](/technique/extracting-data) \| Tools: [Digital Scholar Lab](/tools/digital-scholar-lab-0), [HathiTrust Research Center](/tools/hathitrust-research-center)**Date Created:** 2025\-01\-28**Updated:** 2025\-11\-13
+Technique: [Text and Data Mining](/technique/text-and-data-mining), [Cleaning data](/technique/cleaning-data), [Extracting data](/technique/extracting-data) \| Tools: [Digital Scholar Lab](/tools/digital-scholar-lab-0), [HathiTrust Research Center](/tools/hathitrust-research-center)
+
+**Date Created:** 2025\-01\-28 **Updated:** 2025\-11\-13
